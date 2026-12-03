@@ -75,6 +75,8 @@ section{padding:64px 0 0}
 @media (min-width:860px){section{padding-top:96px}}
 h2.sez{font:700 clamp(1.45rem,5vw,2.1rem)/1.2 var(--tit);margin:0 0 8px;color:var(--testo);text-wrap:balance}
 .lead{margin:0 0 24px;color:var(--grigio);max-width:60ch}
+.offriamo{max-width:66ch;margin:0 0 26px}.offriamo p{margin:0 0 12px;color:var(--grigio)}.offriamo b{color:var(--testo)}
+.gruppo>p+p{margin-top:-4px}
 
 /* la sede */
 .sede{display:grid;grid-template-columns:1fr 1fr;gap:8px}
